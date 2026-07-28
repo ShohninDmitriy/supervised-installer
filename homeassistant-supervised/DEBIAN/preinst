@@ -13,14 +13,14 @@ warn ""
 # Check if we are running on a supported OS
 BYPASS_OS_CHECK=${BYPASS_OS_CHECK:-false}
 supported_os_id="debian"
-supported_os_version_id=("12")
+supported_os_version_id=("13")
 
 source /etc/os-release
 os_supported=false
 
 if [[ "$ID" == "$supported_os_id" ]]; then
     for version in "${supported_os_version_id[@]}"; do
-        if [[ "$VERSION_ID" >= "$version" ]]; then
+        if [[ "$VERSION_ID" == "$version" ]]; then
             os_supported=true
             break
         fi
