@@ -48,12 +48,12 @@ step7() {
     sudo usermod -aG docker root
 }
 step8() {
-    wget https://github.com/home-assistant/os-agent/releases/download/1.14.0/os-agent_1.14.0_linux_aarch64.deb #https://github.com/home-assistant/os-agent/releases/download/1.6.0/os-agent_1.6.0_linux_aarch64.deb
+    wget https://github.com/home-assistant/os-agent/releases/download/1.14.0/os-agent_1.14.0_linux_aarch64.deb
     sudo dpkg -i os-agent_1.14.0_linux_aarch64.deb
     gdbus introspect --system --dest io.hass.os --object-path /io/hass/os
 }
 step9() {
-    wget https://github.com/ShohninDmitriy/supervised-installer/releases/download/4.0.1/homeassistant-supervised13.deb #https://github.com/home-assistant/supervised-installer/releases/latest/download/homeassistant-supervised.deb
+    wget https://github.com/ShohninDmitriy/supervised-installer/releases/download/4.0.1/homeassistant-supervised13.deb
     sudo apt install -y ./homeassistant-supervised13.deb || sudo apt --fix-broken install -y
 }
 step10() {
