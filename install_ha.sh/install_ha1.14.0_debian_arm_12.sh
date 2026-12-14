@@ -28,8 +28,8 @@ step2() {
         network-manager nfs-common systemd-journal-remote systemd-resolved udisks2 wget
 }
 step3() {
-    echo "extraargs=apparmor=1 security=apparmor" | sudo tee -a /boot/orangepiEnv.txt
-    sudo sed -i -e "1 s/\$/ systemd.unified_cgroup_hierarchy=0/" /boot/orangepiEnv.txt
+    echo "extraargs=apparmor=1 security=apparmor" | sudo tee -a /boot/armbianEnv.txt
+    sudo sed -i -e "1 s/\$/ systemd.unified_cgroup_hierarchy=0/" /boot/armbianEnv.txt
     sudo update-initramfs -u
     sudo reboot
 }
