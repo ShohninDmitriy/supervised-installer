@@ -48,8 +48,8 @@ step7() {
     sudo usermod -aG docker root
 }
 step8() {
-    wget https://github.com/home-assistant/os-agent/releases/download/1.10.0/os-agent_1.14.0_linux_aarch64.deb
-    sudo dpkg -i os-agent_1.14.0_linux_aarch64.deb
+    wget https://github.com/home-assistant/os-agent/releases/download/1.14.1/os-agent_1.14.1_linux_aarch64.deb
+    sudo dpkg -i os-agent_1.14.1_linux_aarch64.deb
     gdbus introspect --system --dest io.hass.os --object-path /io/hass/os
 }
 step9() {
